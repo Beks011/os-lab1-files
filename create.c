@@ -1,7 +1,7 @@
 /*
  * Лабораторная работа 1. Создание каталога с содержимым.
  * Используются только функции из раздела 1.2:
- * open, close, read, write, ftruncate, mkdir, link, symlink, chdir, getcwd.
+ * getcwd, open, close, read, write, ftruncate, mkdir, link, symlink.
  *
  * Сборка:  gcc create.c -o create
  * Запуск:  ./create
